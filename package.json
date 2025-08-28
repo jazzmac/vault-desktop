@@ -1,0 +1,22 @@
+{
+  "name": "vault-desktop",
+  "version": "0.1.0",
+  "description": "Vault - Desktop User Management Application",
+  "scripts": {
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "tauri:build:debug": "tauri build --debug",
+    "build:mac": "tauri build --target universal-apple-darwin",
+    "build:windows": "tauri build --target x86_64-pc-windows-msvc",
+    "build:linux": "tauri build --target x86_64-unknown-linux-gnu",
+    "build:all": "npm run build:mac && npm run build:windows && npm run build:linux",
+    "dev": "concurrently \"npm run rails:dev\" \"npm run tauri:dev\"",
+    "rails:dev": "bin/dev",
+    "build": "npm run tauri:build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.8.3",
+    "concurrently": "^9.1.0"
+  }
+}
