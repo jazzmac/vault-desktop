@@ -6,8 +6,8 @@
   "build": {
     "devUrl": "http://localhost:3000",
     "frontendDist": null,
-    "beforeBuildCommand": null,
-    "beforeDevCommand": "bin/dev"
+    "beforeBuildCommand": "RAILS_ENV=production bin/rails assets:precompile && RAILS_ENV=production bin/rails server -d",
+    "beforeDevCommand": null
   },
   "app": {
     "windows": [
